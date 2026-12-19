@@ -2,11 +2,13 @@
 
 I take LLMs to production for a living, and on the side I build tools that stop AI from making me worse at my job.
 
-At Agratas (Tata Group) I fine-tuned a 9B model for enterprise document translation and shipped an agentic RAG system on Llama 8B — vLLM, PyTorch, Celery, Postgres — that screens candidates end to end. It saves the company about $45K a year and ~945 hours of manual work, which is the only kind of eval that matters. Before that I co-wrote a virtual try-on paper at ICCEE 2025 in Singapore that beat the Flow-Style VTON baseline.
+At Agratas (Tata Group) I fine-tuned a 9B model for enterprise document translation and shipped an agentic RAG system on Llama 8B — vLLM, PyTorch, Celery, Postgres — that screens candidates end to end. It saves the company about $45K a year and ~945 hours of manual work, which is the only kind of eval that matters. Now I build AI agents at Nuvento (triage, enrichment, reporting, LLM-generated test automation). AWS Certified AI Practitioner. Before Agratas I co-wrote a virtual try-on paper at ICCEE 2025 in Singapore that beat the Flow-Style VTON baseline.
 
 Somewhere along the way I noticed the tools I use all day are optimized to do the thinking for me, and that this was quietly working. I could review anything and build nothing. So some of what I make now pushes in the other direction.
 
 ### things I've built
+
+**[Aaksharam](https://aaksharam.vercel.app)** — a live word game with real players: 155 players, 392 rounds in its first 9 days. Shipped, launched, played. Judge it by playing it.
 
 **[vibesmith](https://github.com/lesaathvik24/vibesmith)** — an AI pair programmer that refuses to write your code. Two gate hooks physically block Claude from the source files you own; it writes every test, plans the roadmap with you, and teaches — but the tool call to edit your code fails before it executes. You write every line. I built it after catching myself unable to start a project from a blank file, which was alarming.
 
@@ -18,4 +20,4 @@ Somewhere along the way I noticed the tools I use all day are optimized to do th
 
 older stuff — a three-agent pipeline that writes and sings a song about anything ([Melody_Agent](https://github.com/lesaathvik24/Melody_Agent)), a Discord bot that compresses the day's AI news into two minutes ([Daily_Ai_News_Bot](https://github.com/lesaathvik24/Daily_Ai_News_Bot)), currency-forgery detection in TensorFlow ([Fake-Currency-Detection](https://github.com/lesaathvik24/Fake-Currency-Detection)).
 
-lsaathvik24@gmail.com · [linkedin](https://linkedin.com/in/lekhansaathvik)
+lsaathvik24@gmail.com · [linkedin](https://linkedin.com/in/lekhansaathvik) · [x](https://x.com/DeesLe)
